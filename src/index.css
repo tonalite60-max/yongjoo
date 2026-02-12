@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #101322;
+    color: #ffffff;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #101322;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #1337ec44;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #1337ec;
+  }
+  .glass-nav {
+    background: rgba(16, 19, 34, 0.8);
+    backdrop-filter: blur(12px);
+  }
+  .aspect-shorts {
+    aspect-ratio: 9 / 16;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
